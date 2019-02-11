@@ -4,7 +4,9 @@ A template cooresponds to a kind of object (item/properity)
 
 ### Naming
 
-### Type
+## Type
+
+### Linking
 
 ### Choice Field
 
