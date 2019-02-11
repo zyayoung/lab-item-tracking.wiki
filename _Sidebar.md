@@ -4,3 +4,4 @@
   - [Property](https://github.com/zyayoung/lab-item-tracking/wiki/Property)
   - [Template](https://github.com/zyayoung/lab-item-tracking/wiki/Template)
   - [User & Permission](https://github.com/zyayoung/lab-item-tracking/wiki/User-&-Permission)
+  - [Admin](https://github.com/zyayoung/lab-item-tracking/wiki/Admin)
