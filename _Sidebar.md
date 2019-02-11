@@ -1,4 +1,4 @@
-- Guide
+- [Guide](https://github.com/zyayoung/lab-item-tracking/wiki)
   - [Location](https://github.com/zyayoung/lab-item-tracking/wiki/Location)
   - [Items](https://github.com/zyayoung/lab-item-tracking/wiki/Items)
   - [Property](https://github.com/zyayoung/lab-item-tracking/wiki/Property)
