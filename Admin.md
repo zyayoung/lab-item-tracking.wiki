@@ -1,7 +1,5 @@
-# Admin Guide
-
 ## Database management
 
-## User relation
+### Manage User Relationship
 
 ## Traffic & Analysis
